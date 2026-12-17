@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "979844312934",
+    "restype": "watchface",
+    "name": "时阵 / Timegrid",
+    "description": "适配小米手环9pro。\n复刻自 Pebble 表盘 TTMMBRN，并适配六行竖屏布局。\n六套配色：红白灰、蓝白金、冰蓝警示、琥珀终端、荧光绿屏、午夜紫。\n六行独立设置：长按表盘进入编辑-组件，每行可选秒、时分、月日、星期、年份、电量、心率、步数或气温。\n息屏时只显示时分。",
+    "preview": [
+      "media/亮屏.jpg",
+      "media/配色.jpg",
+      "media/设置.jpg",
+      "media/AOD.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/封面.jpg",
+    "author": [
+      {
+        "name": "yeeti1",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/时阵-Timegrid-小米手环9Pro-V1.0.0.bin",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。提供六套配色，每行可从九项组件中独立选择。支持息屏显示。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
