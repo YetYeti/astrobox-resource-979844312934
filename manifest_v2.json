@@ -3,7 +3,7 @@
     "id": "979844312934",
     "restype": "watchface",
     "name": "时阵",
-    "description": "适配小米手环 9 Pro。\n复刻自 Pebble 表盘 TTMMBRN，采用六行竖屏布局。\n六套配色：红白灰、蓝白金、冰蓝警示、琥珀终端、荧光绿屏、午夜紫。\n六行独立设置：长按表盘进入编辑-组件，每行可选秒、时分、月日、星期、年份、电量、心率、步数或气温。\n息屏时只显示最靠上的时分行。",
+    "description": "适配小米手环 9 Pro 和 10 Pro。\n复刻自 Pebble 表盘 TTMMBRN，采用六行竖屏布局。\n六套配色：红白灰、蓝白金、冰蓝警示、琥珀终端、荧光绿屏、午夜紫。\n六行独立设置：长按表盘进入编辑-组件，每行可选秒、时分、月日、星期、年份、电量、心率、步数或气温。\n息屏时只显示最靠上的时分行。",
     "preview": [
       "media/亮屏.jpg",
       "media/配色.jpg",
@@ -22,13 +22,28 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/时阵-小米手环9Pro-V1.0.0.bin",
-      "versionCode": 65536,
+      "version": "1.1.0",
+      "file_name": "downloads/时阵-小米手环9Pro-10Pro-V1.1.0.bin",
+      "versionCode": 65792,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增小米手环 10 Pro 支持。"
+        },
         {
           "version": "1.0.0",
           "content": "首次发布。提供六套配色，每行可从九项组件中独立选择。支持息屏显示。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/时阵-小米手环9Pro-10Pro-V1.1.0.bin",
+      "versionCode": 65792,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增小米手环 10 Pro 支持。"
         }
       ]
     }
